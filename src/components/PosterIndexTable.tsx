@@ -9,7 +9,7 @@ interface PosterIndexTableProps {
 }
 
 export function PosterIndexTable({ lang, onOpenPlanById }: PosterIndexTableProps) {
-  const [expanded, setExpanded] = useState(false);
+  const [expanded, setExpanded] = useState(true);
   const visibleRows = expanded ? POSTER_INDEX : POSTER_INDEX.slice(0, 10);
 
   return (
@@ -26,7 +26,7 @@ export function PosterIndexTable({ lang, onOpenPlanById }: PosterIndexTableProps
             </h2>
             <p className="mt-1 text-xs text-lic-slate sm:text-sm">
               {lang === 'en'
-                ? 'Every single poster from page 1 to page 33 is mapped to its official LIC plan & full explanation. Click any row to open details.'
+                ? 'All 33 posters are listed below. Select any poster to open its mapped plan details.'
                 : 'पेज 1 से पेज 33 तक हर एक पोस्टर को उसके आधिकारिक LIC प्लान और पूरे विवरण से जोड़ा गया है। विवरण देखने हेतु किसी भी पंक्ति पर क्लिक करें।'}
             </p>
           </div>
