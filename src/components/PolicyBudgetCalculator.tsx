@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useState } from 'react';
 import { Calculator, Info, MessageCircle } from 'lucide-react';
 import { ALL_PLANS } from '../data/plans';
 import { buildWhatsAppLink } from '../data/advisor';
