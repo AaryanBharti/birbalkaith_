@@ -1,42 +1,26 @@
-# Birbal Kaith – Insurance Advisor Website
+# Birbal Kaith — LIC Insurance Advisor Website
 
-A lightweight, responsive static website. No login, backend, database, admin panel, or paid API is required.
+A clean, static, zero-login, shareable React + Vite + Tailwind CSS website designed for **Birbal Kaith (LIC Insurance Advisor)** and deployed on **Vercel** with zero database or backend setup.
 
-## Included
-- Responsive homepage and advisor profile
-- Click-to-call, WhatsApp and email links
-- All 33 pages from the supplied PDF exported as poster images
-- Searchable poster gallery with full-screen preview and next/previous controls
-- WhatsApp enquiry form (opens WhatsApp; does not store submissions)
-- FAQ and clear product/illustration disclaimers
+## Features
+- **All 33 Posters Included & Explained** — Complete 1-to-33 Poster Reference Index mapped to official `licindia.in` plans (`714`, `715`, `720`, `721`, `733`, `734`, `736`, `771`, `881`, `912`, `857/758`).
+- **Rich Bilingual Experience (English / हिंदी)** — Instant language toggle in the header for easy sharing on WhatsApp.
+- **Direct Contact Actions** — One-tap dial pad (`tel:+919736966800`), WhatsApp inquiry (`https://wa.me/919736966800`) pre-filled with the selected plan name, and direct email (`mailto:sbkaith005@gmail.com`).
+- **Shareable Deep Links** — Every plan has its own shareable URL (`?plan=jeevan-anand-715`).
+- **Interactive Ready Reckoners** — Live slider for the 16-Pay / 25-Year chart (Poster #30) and term switcher for Jeevan Lakshya 733 (Poster #17).
+- **Honest Clarifications** — Highlights illustrative vs guaranteed figures, corrects poster arithmetic/table typos, and excludes third-party phone numbers.
 
-## Run locally
-Open `index.html` in a browser, or run a local static server from this folder:
-
-```bash
-python -m http.server 8000
-```
-
-Then visit http://localhost:8000.
-
-## Live site
-- **Vercel:** https://birbalkaith-lic-advisor.vercel.app
+## Repository & Deployment
 - **GitHub:** https://github.com/AaryanBharti/birbalkaith_
+- **Vercel:** Static Vite build (`npm run build` -> `dist/`).
 
-## Deploy to Vercel
-The site is deployed as the Vercel project `birbalkaith-lic-advisor` (static site, framework preset **Other**, no build command, no environment variables).
-
-To deploy a new version from this folder:
-
+## Local Development
 ```bash
-vercel link --yes --project birbalkaith-lic-advisor
-vercel deploy --prod --yes
+npm install
+npm run dev
 ```
 
-To enable automatic deployments on every push, connect the project to the GitHub repository from the Vercel dashboard (Project → Settings → Git) using an account that has admin/write access to the repository.
-
-## Update contact details
-Search for `9736968800` and `sbkaith005@gmail.com` in `index.html` and `script.js` if details change. Phone links use the international India format `+91`.
-
-## Content note
-The supplied PDF has 33 pages; each page is retained as an image in `assets/posters/`. Poster labels are intentionally generic so the site does not guess product names, policy numbers, returns or availability from promotional artwork. Verify current product details against official LIC documents before advising customers.
+## Production Build
+```bash
+npm run build
+```
