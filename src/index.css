@@ -42,3 +42,44 @@
 .animate-modal {
   animation: modalSlideUp 0.22s cubic-bezier(0.16, 1, 0.3, 1);
 }
+
+
+/* Visual refresh: human-centered family imagery and refined advisor identity */
+.lic-brand-emblem { position: relative; overflow: hidden; background: linear-gradient(145deg,#071d49,#1456a0); }
+.lic-brand-emblem::after { content:""; position:absolute; inset:3px; border:1px solid rgba(245,184,0,.4); border-radius:13px; pointer-events:none; }
+.people-first-section { position:relative; isolation:isolate; }
+.people-photo-grid { min-height:440px; position:relative; display:grid; grid-template-columns:1.15fr .85fr; grid-template-rows:1fr .72fr; gap:14px; }
+.people-photo { position:relative; overflow:hidden; border-radius:24px; background:#dce7f3; box-shadow:0 16px 45px rgba(11,37,89,.12); }
+.people-photo img { width:100%; height:100%; object-fit:cover; display:block; transition:transform .7s cubic-bezier(.2,.7,.2,1); }
+.people-photo:hover img { transform:scale(1.045); }
+.people-photo-main { grid-row:1 / span 2; min-height:430px; }
+.people-photo-main img { object-position:48% center; }
+.people-photo-main::after { content:""; position:absolute; inset:45% 0 0; background:linear-gradient(transparent,rgba(5,23,52,.72)); }
+.people-photo-main span { position:absolute; z-index:1; bottom:22px; left:22px; color:white; font-weight:800; font-size:15px; letter-spacing:.01em; }
+.people-photo-side { min-height:220px; }
+.people-photo-small { min-height:190px; }
+.people-first-copy { padding:12px 0; }
+.people-eyebrow { display:inline-flex; align-items:center; gap:9px; color:#9b7211; font-size:10px; font-weight:900; letter-spacing:.2em; }
+.people-eyebrow::before { content:""; width:24px; height:2px; background:#e2b33e; }
+.people-first-copy h2 { max-width:560px; margin:16px 0; color:#0b2559; font-size:clamp(30px,4vw,46px); font-weight:900; line-height:1.12; letter-spacing:-.04em; }
+.people-first-copy h2 em { color:#1760a6; font-style:normal; }
+.people-first-copy p { max-width:560px; color:#52647c; font-size:14px; line-height:1.9; }
+.people-steps { display:grid; gap:12px; margin:25px 0; }
+.people-steps div { display:flex; align-items:center; gap:13px; color:#1b3150; font-size:13px; }
+.people-steps span { display:grid; width:31px; height:31px; place-items:center; flex:none; border:1px solid #e5c66d; border-radius:10px; color:#966f12; font-size:10px; font-weight:900; background:#fffaf0; }
+.people-steps b { font-weight:800; }
+.people-cta { display:inline-flex; align-items:center; gap:22px; border-radius:12px; padding:14px 19px; color:white; background:#0b2559; font-size:13px; font-weight:800; box-shadow:0 9px 25px rgba(11,37,89,.17); transition:transform .2s,background .2s; }
+.people-cta:hover { transform:translateY(-2px); background:#124b8c; }
+.people-cta span { color:#f5b800; font-size:17px; }
+@media(max-width:767px) {
+ .people-first-section { padding-top:42px; padding-bottom:46px; }
+ .people-photo-grid { min-height:330px; gap:9px; }
+ .people-photo-main { min-height:320px; border-radius:18px; }
+ .people-photo-side,.people-photo-small { min-height:0; border-radius:16px; }
+ .people-photo-main span { left:14px; bottom:15px; font-size:12px; }
+ .people-first-copy h2 { font-size:33px; }
+ .people-first-copy p { font-size:13px; }
+}
+@media(prefers-reduced-motion:reduce) {
+ .people-photo img,.people-cta { transition:none; }
+}
