@@ -135,6 +135,31 @@ export function PlanDetailModal({ plan, lang, onClose }: PlanDetailModalProps) {
         </div>
 
         <div className="flex-1 space-y-6 overflow-y-auto px-5 py-5 sm:px-7 sm:py-6">
+          <section aria-label={lang === 'en' ? 'Original poster' : 'मूल पोस्टर'}>
+            <div className="mb-3 flex items-center justify-between gap-3">
+              <h3 className="text-xs font-extrabold uppercase tracking-wider text-lic-blue">
+                {lang === 'en' ? 'Original Poster' : 'मूल पोस्टर'}
+              </h3>
+              <span className="text-[11px] font-semibold text-lic-slate">
+                {lang === 'en' ? 'From the 33-page poster collection' : '33-पेज पोस्टर संग्रह से'}
+              </span>
+            </div>
+            <div className={plan.posterNumbers.length > 1 ? 'grid gap-3 sm:grid-cols-2' : 'grid gap-3'}>
+              {plan.posterNumbers.map((posterNumber) => (
+                <figure key={posterNumber} className="overflow-hidden rounded-2xl border border-slate-200 bg-slate-50">
+                  <img
+                    src={'/posters/poster-' + String(posterNumber).padStart(2, '0') + '.jpg'}
+                    alt={'LIC poster ' + posterNumber + ': ' + plan.title.en}
+                    loading="lazy"
+                    className="mx-auto block h-auto max-h-[680px] w-full object-contain"
+                  />
+                  <figcaption className="border-t border-slate-200 px-3 py-2 text-center text-[11px] font-semibold text-lic-slate">
+                    {lang === 'en' ? 'Poster #' + posterNumber : 'पोस्टर #' + posterNumber}
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+          </section>
           <div>
             <h3 className="text-xs font-extrabold uppercase tracking-wider text-lic-blue">
               {lang === 'en' ? 'Plan Overview' : 'योजना का सरल विवरण'}

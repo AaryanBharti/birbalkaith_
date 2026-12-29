@@ -3,6 +3,7 @@ import { Search, X, Phone, MessageCircle, Filter } from 'lucide-react';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { InteractiveReckoner } from './components/InteractiveReckoner';
+import { PolicyBudgetCalculator } from './components/PolicyBudgetCalculator';
 import { PlanCard } from './components/PlanCard';
 import { PlanDetailModal } from './components/PlanDetailModal';
 import { PosterIndexTable } from './components/PosterIndexTable';
@@ -107,6 +108,32 @@ export default function App() {
         onShareSite={handleShareSite}
         copiedSite={copiedSite}
       />
+
+      <section className="people-first-section mx-auto grid max-w-7xl gap-8 px-4 py-12 sm:px-6 lg:grid-cols-[1.05fr_.95fr] lg:items-center lg:gap-14 lg:px-8 lg:py-16">
+        <div className="people-photo-grid">
+          <div className="people-photo people-photo-main">
+            <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=1100&q=85" alt={lang === 'en' ? 'Parents spending time with their children' : 'माता-पिता अपने बच्चों के साथ समय बिताते हुए'} loading="lazy" />
+            <span>{lang === 'en' ? 'For the moments that matter' : 'उन पलों के लिए जो मायने रखते हैं'}</span>
+          </div>
+          <div className="people-photo people-photo-side">
+            <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=85" alt={lang === 'en' ? 'A family discussing their future plans' : 'परिवार अपने भविष्य की योजना पर चर्चा करते हुए'} loading="lazy" />
+          </div>
+          <div className="people-photo people-photo-small">
+            <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=700&q=85" alt={lang === 'en' ? 'A happy family together' : 'एक खुशहाल परिवार'} loading="lazy" />
+          </div>
+        </div>
+        <div className="people-first-copy">
+          <span className="people-eyebrow">{lang === 'en' ? 'PEOPLE FIRST, ALWAYS' : 'लोग सबसे पहले'}</span>
+          <h2>{lang === 'en' ? <>Every family's story is <em>different.</em></> : <>हर परिवार की कहानी <em>अलग होती है।</em></>}</h2>
+          <p>{lang === 'en' ? 'A child’s education, a home, long-term savings or a comfortable retirement — the right conversation starts with what matters to you. Explore the plans, understand the terms and ask questions before making a decision.' : 'बच्चों की शिक्षा, अपना घर, लंबी अवधि की बचत या आरामदायक रिटायरमेंट — सही बातचीत आपकी जरूरतों से शुरू होती है। प्लान समझें, शर्तें पढ़ें और फैसला लेने से पहले सवाल पूछें।'}</p>
+          <div className="people-steps">
+            <div><span>01</span><b>{lang === 'en' ? 'Understand your goal' : 'अपना लक्ष्य समझें'}</b></div>
+            <div><span>02</span><b>{lang === 'en' ? 'Compare policy details' : 'पॉलिसी की तुलना करें'}</b></div>
+            <div><span>03</span><b>{lang === 'en' ? 'Decide with clarity' : 'समझदारी से निर्णय लें'}</b></div>
+          </div>
+          <a href={stickyWa} target="_blank" rel="noopener noreferrer" className="people-cta">{lang === 'en' ? "Talk about your family's needs" : 'अपने परिवार की जरूरतों पर बात करें'} <span>↗</span></a>
+        </div>
+      </section>
 
       <main id="plans" className="mx-auto max-w-7xl px-4 pb-6 pt-12 sm:px-6 lg:px-8">
         <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
@@ -227,6 +254,8 @@ export default function App() {
       </main>
 
       <InteractiveReckoner lang={lang} onOpenPlanById={handleOpenPlanById} />
+
+      <PolicyBudgetCalculator lang={lang} />
 
       <PosterIndexTable lang={lang} onOpenPlanById={handleOpenPlanById} />
 

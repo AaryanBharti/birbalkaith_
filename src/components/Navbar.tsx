@@ -12,14 +12,20 @@ export function Navbar({ lang, onToggleLang }: NavbarProps) {
     <header className="sticky top-0 z-40 border-b border-lic-navy/10 bg-white/95 backdrop-blur-md">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8">
         <a href="#top" className="flex items-center gap-3 min-w-0">
-          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-lic-navy text-lic-gold shadow-sm ring-2 ring-lic-gold/30">
-            <ShieldCheck className="h-5 w-5" />
+          <div className="lic-brand-emblem flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-lic-navy text-lic-gold shadow-lg ring-2 ring-lic-gold/40">
+            <svg viewBox="0 0 48 48" className="h-8 w-8" aria-hidden="true">
+              <path d="M24 3 42 10v12c0 11-7.5 18.5-18 23C13.5 40.5 6 33 6 22V10L24 3Z" fill="none" stroke="currentColor" strokeWidth="2"/>
+              <path d="M12 25c4-5 8-5 12-1 4-4 8-4 12 1M14 30c6 4 14 4 20 0M19 17h10" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/>
+            </svg>
           </div>
           <div className="min-w-0">
-            <div className="truncate text-sm font-extrabold tracking-tight text-lic-navy sm:text-base">
-              {lang === 'en' ? ADVISOR.name : ADVISOR.nameHi}
+            <div className="flex items-center gap-1.5">
+              <span className="truncate text-sm font-extrabold tracking-tight text-lic-navy sm:text-base">
+                {lang === 'en' ? ADVISOR.name : ADVISOR.nameHi}
+              </span>
+              <span className="rounded-md bg-lic-gold/20 px-1.5 py-0.5 text-[9px] font-black tracking-widest text-lic-navy">LIC</span>
             </div>
-            <div className="truncate text-[11px] font-semibold text-lic-slate">
+            <div className="truncate text-[10px] font-bold uppercase tracking-[0.12em] text-lic-slate">
               {ADVISOR.role[lang]}
             </div>
           </div>
