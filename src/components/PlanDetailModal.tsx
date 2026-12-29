@@ -148,7 +148,7 @@ export function PlanDetailModal({ plan, lang, onClose }: PlanDetailModalProps) {
               {plan.posterNumbers.map((posterNumber) => (
                 <figure key={posterNumber} className="overflow-hidden rounded-2xl border border-slate-200 bg-slate-50">
                   <img
-                    src={'/posters/poster-page-' + String(posterNumber).padStart(2, '0') + '.jpg'}
+                    src={'/posters/poster-' + String(posterNumber).padStart(2, '0') + '.jpg'}
                     alt={'LIC poster ' + posterNumber + ': ' + plan.title.en}
                     loading="lazy"
                     className="mx-auto block h-auto max-h-[680px] w-full object-contain"
