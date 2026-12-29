@@ -19,12 +19,21 @@ python -m http.server 8000
 
 Then visit http://localhost:8000.
 
+## Live site
+- **Vercel:** https://birbalkaith-lic-advisor.vercel.app
+- **GitHub:** https://github.com/AaryanBharti/birbalkaith_
+
 ## Deploy to Vercel
-1. Upload this folder to a GitHub repository.
-2. In Vercel, choose **Add New → Project** and import the repository.
-3. Framework preset: **Other**.
-4. Build command: leave blank. Output directory: `.` (or leave the default static setting).
-5. Deploy. No environment variables are required.
+The site is deployed as the Vercel project `birbalkaith-lic-advisor` (static site, framework preset **Other**, no build command, no environment variables).
+
+To deploy a new version from this folder:
+
+```bash
+vercel link --yes --project birbalkaith-lic-advisor
+vercel deploy --prod --yes
+```
+
+To enable automatic deployments on every push, connect the project to the GitHub repository from the Vercel dashboard (Project → Settings → Git) using an account that has admin/write access to the repository.
 
 ## Update contact details
 Search for `9736968800` and `sbkaith005@gmail.com` in `index.html` and `script.js` if details change. Phone links use the international India format `+91`.
