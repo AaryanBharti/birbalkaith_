@@ -130,7 +130,7 @@ export default function App() {
             <div><span>02</span><b>{lang === 'en' ? 'Compare policy details' : 'पॉलिसी की तुलना करें'}</b></div>
             <div><span>03</span><b>{lang === 'en' ? 'Decide with clarity' : 'समझदारी से निर्णय लें'}</b></div>
           </div>
-          <a href={stickyWa} target="_blank" rel="noopener noreferrer" className="people-cta">{lang === 'en' ? 'Talk about your family's needs' : 'अपने परिवार की जरूरतों पर बात करें'} <span>↗</span></a>
+          <a href={stickyWa} target="_blank" rel="noopener noreferrer" className="people-cta">{lang === 'en' ? "Talk about your family's needs" : 'अपने परिवार की जरूरतों पर बात करें'} <span>↗</span></a>
         </div>
       </section>
 
