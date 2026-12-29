@@ -3,6 +3,7 @@ import { Search, X, Phone, MessageCircle, Filter } from 'lucide-react';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { InteractiveReckoner } from './components/InteractiveReckoner';
+import { PolicyBudgetCalculator } from './components/PolicyBudgetCalculator';
 import { PlanCard } from './components/PlanCard';
 import { PlanDetailModal } from './components/PlanDetailModal';
 import { PosterIndexTable } from './components/PosterIndexTable';
@@ -253,6 +254,8 @@ export default function App() {
       </main>
 
       <InteractiveReckoner lang={lang} onOpenPlanById={handleOpenPlanById} />
+
+      <PolicyBudgetCalculator lang={lang} />
 
       <PosterIndexTable lang={lang} onOpenPlanById={handleOpenPlanById} />
 
